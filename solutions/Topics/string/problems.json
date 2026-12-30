@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T07:06:42.756Z",
+  "updatedAt": "2026-12-30T07:10:50.455Z",
   "problems": [
     {
       "frontendId": "3",
@@ -43,7 +43,7 @@
           "filename": "0030-substring-with-concatenation-of-all-words.js",
           "path": "solutions/0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.js",
           "sha": "55b85aa5d802dda24ac70868552b93c99017840d",
-          "lastSyncedAt": "2026-12-30T07:06:42.756Z"
+          "lastSyncedAt": "2026-12-30T07:10:50.455Z"
         }
       ]
     },
