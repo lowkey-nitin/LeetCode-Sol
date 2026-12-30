@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T05:52:44.631Z",
+  "updatedAt": "2026-12-30T06:34:14.388Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "solutions/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.js",
           "sha": "bb918f66ab1612dd35e29b40cc6e56b15b8b0824",
           "lastSyncedAt": "2026-12-30T05:52:44.631Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
+      "problemName": "0485-max-consecutive-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones/",
+      "folderPath": "solutions/0485-max-consecutive-ones/",
+      "readmePath": "solutions/0485-max-consecutive-ones/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0485-max-consecutive-ones.js",
+          "path": "solutions/0485-max-consecutive-ones/0485-max-consecutive-ones.js",
+          "sha": "e60b47217e2051fea4c4bf74160aac9762881776",
+          "lastSyncedAt": "2026-12-30T06:34:14.388Z"
         }
       ]
     },
