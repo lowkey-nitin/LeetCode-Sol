@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T05:44:05.464Z",
+  "updatedAt": "2026-12-30T06:12:15.985Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "solutions/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.js",
           "sha": "179d446425874d80744002fc00347db226c35323",
           "lastSyncedAt": "2026-12-30T05:44:05.464Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "problemName": "0567-permutation-in-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-in-string/",
+      "folderPath": "solutions/0567-permutation-in-string/",
+      "readmePath": "solutions/0567-permutation-in-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0567-permutation-in-string.js",
+          "path": "solutions/0567-permutation-in-string/0567-permutation-in-string.js",
+          "sha": "59690e413c9370a2ec8ede25bcf1f4dcb97af958",
+          "lastSyncedAt": "2026-12-30T06:12:15.985Z"
         }
       ]
     }
