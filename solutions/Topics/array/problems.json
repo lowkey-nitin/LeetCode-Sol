@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T07:11:31.200Z",
+  "updatedAt": "2026-12-30T07:11:37.650Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,14 @@
           "path": "solutions/0001-two-sum/0001-two-sum.java",
           "sha": "22f709d841a98457a3753364c73bdbdf233a308e",
           "lastSyncedAt": "2026-12-29T07:58:34.826Z"
+        },
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0001-two-sum.js",
+          "path": "solutions/0001-two-sum/0001-two-sum.js",
+          "sha": "f20f57d44aae292517eef1e7ac75d2e6c1375835",
+          "lastSyncedAt": "2026-12-30T07:11:37.650Z"
         }
       ]
     },
