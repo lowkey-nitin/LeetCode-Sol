@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-30T07:10:50.455Z",
+  "updatedAt": "2026-12-30T07:11:01.180Z",
   "problems": [
     {
       "frontendId": "3",
@@ -83,7 +83,7 @@
           "filename": "0567-permutation-in-string.js",
           "path": "solutions/0567-permutation-in-string/0567-permutation-in-string.js",
           "sha": "59690e413c9370a2ec8ede25bcf1f4dcb97af958",
-          "lastSyncedAt": "2026-12-30T06:12:15.985Z"
+          "lastSyncedAt": "2026-12-30T07:11:01.180Z"
         }
       ]
     },
