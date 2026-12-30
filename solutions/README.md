@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 7 | 4 | 3 | 0 |
+| 8 | 4 | 3 | 1 |
 
 ## Activity
 
@@ -16,20 +16,20 @@ Contains topicwise list of solved problems.
 | Date | Problems |
 | --- | ---: |
 | 2026-12-29 | 1 |
-| 2026-12-30 | 6 |
+| 2026-12-30 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 5 | 71% |
-| Sliding Window | 4 | 57% |
-| Hash Table | 3 | 43% |
-| String | 2 | 29% |
-| Binary Search | 1 | 14% |
-| Dynamic Programming | 1 | 14% |
-| Prefix Sum | 1 | 14% |
-| Two Pointers | 1 | 14% |
+| Array | 5 | 63% |
+| Sliding Window | 5 | 63% |
+| Hash Table | 4 | 50% |
+| String | 3 | 38% |
+| Binary Search | 1 | 13% |
+| Dynamic Programming | 1 | 13% |
+| Prefix Sum | 1 | 13% |
+| Two Pointers | 1 | 13% |
 
 ## Topics
 
@@ -38,9 +38,9 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 5 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
-| [Hash Table](Topics/hash-table/) | 3 |
+| [Hash Table](Topics/hash-table/) | 4 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
-| [Sliding Window](Topics/sliding-window/) | 4 |
-| [String](Topics/string/) | 2 |
+| [Sliding Window](Topics/sliding-window/) | 5 |
+| [String](Topics/string/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 1 |
 <!---LeetHub Summary End-->
