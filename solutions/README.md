@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 3 | 2 | 1 | 0 |
+| 4 | 3 | 1 | 0 |
 
 ## Activity
 
@@ -16,22 +16,24 @@ Contains topicwise list of solved problems.
 | Date | Problems |
 | --- | ---: |
 | 2026-12-29 | 1 |
-| 2026-12-30 | 2 |
+| 2026-12-30 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 2 | 67% |
-| Hash Table | 2 | 67% |
-| Sliding Window | 2 | 67% |
-| String | 1 | 33% |
+| Array | 3 | 75% |
+| Hash Table | 2 | 50% |
+| Sliding Window | 2 | 50% |
+| Dynamic Programming | 1 | 25% |
+| String | 1 | 25% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 2 |
+| [Array](Topics/array/) | 3 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Hash Table](Topics/hash-table/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [String](Topics/string/) | 1 |
