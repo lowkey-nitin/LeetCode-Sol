@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T07:11:19.694Z",
+  "updatedAt": "2026-12-30T07:11:31.200Z",
   "problems": [
     {
       "frontendId": "1",
@@ -103,7 +103,7 @@
           "filename": "0643-maximum-average-subarray-i.js",
           "path": "solutions/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.js",
           "sha": "7df380563ca3bdf497c95f99617ab6a50a5d33d4",
-          "lastSyncedAt": "2026-12-30T05:31:15.047Z"
+          "lastSyncedAt": "2026-12-30T07:11:31.200Z"
         }
       ]
     }
