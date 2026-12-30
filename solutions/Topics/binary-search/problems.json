@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "binary-search",
+    "name": "Binary Search",
+    "tagId": "11"
+  },
+  "updatedAt": "2026-12-30T05:52:44.631Z",
+  "problems": [
+    {
+      "frontendId": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "problemName": "0209-minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "folderPath": "solutions/0209-minimum-size-subarray-sum/",
+      "readmePath": "solutions/0209-minimum-size-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0209-minimum-size-subarray-sum.js",
+          "path": "solutions/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.js",
+          "sha": "bb918f66ab1612dd35e29b40cc6e56b15b8b0824",
+          "lastSyncedAt": "2026-12-30T05:52:44.631Z"
+        }
+      ]
+    }
+  ]
+}
