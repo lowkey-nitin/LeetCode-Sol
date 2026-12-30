@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-30T05:44:05.464Z",
+  "updatedAt": "2026-12-30T05:52:44.631Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "solutions/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.js",
           "sha": "179d446425874d80744002fc00347db226c35323",
           "lastSyncedAt": "2026-12-30T05:44:05.464Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "problemName": "0209-minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "folderPath": "solutions/0209-minimum-size-subarray-sum/",
+      "readmePath": "solutions/0209-minimum-size-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0209-minimum-size-subarray-sum.js",
+          "path": "solutions/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.js",
+          "sha": "bb918f66ab1612dd35e29b40cc6e56b15b8b0824",
+          "lastSyncedAt": "2026-12-30T05:52:44.631Z"
         }
       ]
     },
