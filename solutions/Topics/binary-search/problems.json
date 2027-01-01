@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-30T07:11:09.327Z",
+  "updatedAt": "2027-01-01T05:48:02.114Z",
   "problems": [
     {
       "frontendId": "209",
@@ -24,6 +24,26 @@
           "path": "solutions/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.js",
           "sha": "bb918f66ab1612dd35e29b40cc6e56b15b8b0824",
           "lastSyncedAt": "2026-12-30T07:11:09.327Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "problemName": "0278-first-bad-version",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+      "folderPath": "solutions/0278-first-bad-version/",
+      "readmePath": "solutions/0278-first-bad-version/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0278-first-bad-version.js",
+          "path": "solutions/0278-first-bad-version/0278-first-bad-version.js",
+          "sha": "88795d043ed0bbf62dfd7b12b0e552bc58f7f376",
+          "lastSyncedAt": "2027-01-01T05:48:02.114Z"
         }
       ]
     }
