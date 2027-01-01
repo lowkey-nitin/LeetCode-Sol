@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "linked-list",
+    "name": "Linked List",
+    "tagId": "7"
+  },
+  "updatedAt": "2027-01-01T05:59:40.812Z",
+  "problems": [
+    {
+      "frontendId": "21",
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "problemName": "0021-merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "folderPath": "solutions/0021-merge-two-sorted-lists/",
+      "readmePath": "solutions/0021-merge-two-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0021-merge-two-sorted-lists.js",
+          "path": "solutions/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.js",
+          "sha": "50ce1a7c9afaf7461cbf1d06774a637340eaa96a",
+          "lastSyncedAt": "2027-01-01T05:59:40.812Z"
+        }
+      ]
+    }
+  ]
+}
