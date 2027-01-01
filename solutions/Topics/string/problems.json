@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T07:11:25.233Z",
+  "updatedAt": "2027-01-01T06:01:55.587Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "solutions/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.js",
           "sha": "179d446425874d80744002fc00347db226c35323",
           "lastSyncedAt": "2026-12-30T07:11:25.233Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "6",
+      "title": "Zigzag Conversion",
+      "slug": "zigzag-conversion",
+      "problemName": "0006-zigzag-conversion",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/zigzag-conversion/",
+      "folderPath": "solutions/0006-zigzag-conversion/",
+      "readmePath": "solutions/0006-zigzag-conversion/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0006-zigzag-conversion.js",
+          "path": "solutions/0006-zigzag-conversion/0006-zigzag-conversion.js",
+          "sha": "88cd8aac812020d5d05583eb6602dad3cf3a2798",
+          "lastSyncedAt": "2027-01-01T06:01:55.587Z"
         }
       ]
     },
