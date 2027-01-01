@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "interactive",
+    "name": "Interactive",
+    "tagId": "61059"
+  },
+  "updatedAt": "2027-01-01T05:48:02.114Z",
+  "problems": [
+    {
+      "frontendId": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "problemName": "0278-first-bad-version",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+      "folderPath": "solutions/0278-first-bad-version/",
+      "readmePath": "solutions/0278-first-bad-version/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0278-first-bad-version.js",
+          "path": "solutions/0278-first-bad-version/0278-first-bad-version.js",
+          "sha": "88795d043ed0bbf62dfd7b12b0e552bc58f7f376",
+          "lastSyncedAt": "2027-01-01T05:48:02.114Z"
+        }
+      ]
+    }
+  ]
+}
